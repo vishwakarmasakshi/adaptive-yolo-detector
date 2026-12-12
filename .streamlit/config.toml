@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#08705E"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EFF4F3"
+textColor = "#192F30"
+font = "Inter, sans-serif"
+
+[server]
+address = "127.0.0.1"
+maxUploadSize = 100
+
+[browser]
+gatherUsageStats = false
